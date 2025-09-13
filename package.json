@@ -1,0 +1,19 @@
+{
+  "name": "napi-hello-world",
+  "version": "1.0.0",
+  "description": "A simple Hello World N-API addon for Node.js",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "build": "node-gyp rebuild",
+    "configure": "node-gyp configure"
+  },
+  "gypfile": true,
+  "dependencies": {
+    "node-addon-api": "^8.0.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^10.1.0"
+  }
+}
